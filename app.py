@@ -4,8 +4,8 @@ import requests
 app = Flask(__name__)
 
 # Replace with your own Google CSE API key and CX (Search Engine ID)
-API_KEY = "AIzaSyAqnKqSDuZdvlj-Te4tTILYTaZ1I-Clt50"
-CSE_ID = "f262f64b73d104d5b"
+API_KEY = "api_key"
+CSE_ID = "cse_id"
 
 def google_search(query):
     url = f"https://www.googleapis.com/customsearch/v1?q={query}&key={API_KEY}&cx={CSE_ID}"
@@ -24,4 +24,5 @@ def search():
     return jsonify(results)
 
 if __name__ == '__main__':
+
     app.run(debug=True)
